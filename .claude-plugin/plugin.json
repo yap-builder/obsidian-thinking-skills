@@ -1,0 +1,9 @@
+{
+  "name": "obsidian-thinking-skills",
+  "description": "Claude Code skills that read your Obsidian vault and help you think a decision through: where you stand, what is at stake, the strongest case against your plan, and one action for today.",
+  "author": { "name": "yap-builder" },
+  "homepage": "https://github.com/yap-builder/obsidian-thinking-skills",
+  "repository": "https://github.com/yap-builder/obsidian-thinking-skills",
+  "license": "MIT",
+  "keywords": ["obsidian", "claude-code", "skills", "decision-making", "thinking", "notes"]
+}

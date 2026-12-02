@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-thinking-skills",
+  "owner": { "name": "yap-builder" },
+  "plugins": [
+    {
+      "name": "obsidian-thinking-skills",
+      "source": "./",
+      "description": "Claude Code skills that read your Obsidian vault and help you think a decision through."
+    }
+  ]
+}
