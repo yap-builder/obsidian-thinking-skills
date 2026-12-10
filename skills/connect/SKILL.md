@@ -20,7 +20,7 @@ Prioritize the non-obvious. If a connection is already written in a note, I don'
 End with **the single most important connection** and where to start.
 
 ## Rules
-- Minimum 3 connections, maximum 6. Quality, not quantity.
+- 3 to 6 connections. If the vault honestly holds fewer, give fewer and say so; never stretch a link to reach the count. Quality, not quantity.
 - Concrete, not abstract. Never "everything is interconnected."
 - Be honest about conflicts, not just the pleasant synergies.
 - **Write the output in my language**, the one I write to you in.

@@ -47,5 +47,5 @@ claude plugin marketplace remove obsidian-thinking-skills
 | --- | --- |
 | `/think` is not found after install | Restart Claude Code, then check `claude plugin list`. |
 | Another skill runs for `/think` or another name | The name is taken. Use the long form, `/obsidian-thinking-skills:think`. |
-| The answer comes in an unexpected language | Tell the user to add a few words in their language after the command. |
+| The answer comes in an unexpected language | Add a line like `Always answer me in English.` (in the user's language) to `CLAUDE.md` in the vault's top folder; create the file if there is none. |
 | A command misses part of the vault | Claude Code was started in a subfolder. Start it in the vault's top folder. |

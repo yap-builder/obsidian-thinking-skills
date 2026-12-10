@@ -1,11 +1,14 @@
 {
   "name": "obsidian-thinking-skills",
-  "owner": { "name": "yap-builder" },
+  "owner": {
+    "name": "yap-builder"
+  },
+  "description": "Claude Code skills that read your Obsidian vault and think with you: where you stand, what connects across your notes, what a decision really turns on, and the strongest case against your plan.",
   "plugins": [
     {
       "name": "obsidian-thinking-skills",
       "source": "./",
-      "description": "Claude Code skills that read your Obsidian vault and help you think a decision through."
+      "description": "Claude Code skills that read your Obsidian vault and think with you: where you stand, what connects across your notes, what a decision really turns on, and the strongest case against your plan."
     }
   ]
 }

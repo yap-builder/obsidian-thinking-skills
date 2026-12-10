@@ -1,16 +1,14 @@
 # obsidian-thinking-skills
 
-**Claude Code skills that read your Obsidian vault and help you think a decision through: where you stand, what is at stake, the strongest case against your plan, and one action for today.**
+**Claude Code skills that read your Obsidian vault and think with you: where you stand, what connects across your notes, what a decision really turns on, and the strongest case against your plan.**
 
-Twelve commands for Claude Code. Each one reads your notes, answers from them with sources, and marks a guess as a guess. They don't decide for you.
+Twelve commands for Claude Code. Most of them read your notes, answer from them with sources, and mark a guess as a guess. They don't decide for you.
 
-Here is `/next` on a test vault of a made-up backend developer (35 notes: a job offer with a deadline, an open source side project, a lease, money):
+Here is the main finding from `/connect` on a test vault of a made-up backend developer in Leipzig (35 notes: a job at Fernhill, an offer from a startup called Quarry that expires in six days, a partner in Hamburg, a lease with a notice deadline, money):
 
-> - **Action:** Write and send Tom at Quarry a short email with two questions. First, does the IP clause apply to logpipe, an open-source side project, and can they carve it out in writing? Second, can you see the runway numbers?
-> - **Why this one:** Tom's reply is the only thing here that depends on someone else. The Quarry decision is due Dec 5, and the logpipe, base-salary and runway questions can't be settled until he answers. Every day you wait comes straight out of the time you have to decide.
-> - **First step:** Open a blank email to Tom and write three sentences. Say you're serious about the offer. Quote the IP clause as it appears in the contract. Ask for a logpipe exclusion and for the runway figure. Send it within 10 minutes, without polishing it.
+> ## The single most important connection: #4, location decides the job
 >
-> **What would change the pick:** the lease notice is due tomorrow (Nov 30). If your lease auto-renews and you'd be locked in until 2027-02-28, take 5 minutes to find the renewal terms in the contract first. The notes don't say what happens if you miss the deadline. If missing it only means staying, the email to Tom comes first. If missing it means a costly lock-in, the lease comes first.
+> The Quarry-or-Fernhill question looks like salary against equity against risk. Under it is "where do I live", and the lease notice forces that answer **tomorrow**, five days before the offer expires. Not giving notice probably means renewing, which would commit you to Leipzig and effectively to Fernhill. Giving notice without a job lined up costs you the apartment. I don't know your lease's renewal terms, so that's the first thing to find out.
 
 ## Why
 
@@ -109,22 +107,29 @@ If a name is already taken by another command you have, use the long form, for e
 
 ## Tested
 
+The commands grew out of the author's own versions, used on a real vault of about 500 notes (`/think` since June 2026), these days with Opus at `xhigh` effort.
+
+The pack's own test runs all used Sonnet 5.5 as the main model, at Claude Code's default effort, with no personal settings loaded:
+
 - Claude Code 2.1.332 on macOS, main model Sonnet 5.5, November 2026: all 12 commands ran on the made-up vault above. `/attack` ran its helpers on Haiku, Sonnet and Opus.
 - Claude Code 2.1.334, December 2026: the plugin installed from a local copy of this repo into an empty Claude Code config, with all 12 skills found. Loaded as a plugin, the short names, the long names and `/chain`'s phases all worked.
-- Not tested: large vaults (thousands of notes), main models other than Sonnet, Windows and Linux.
+- Copied into a vault's `.claude/skills/` instead (December 2026): the skills loaded and `/next` ran.
+- December 2026, a vault of 2,037 notes (35 real ones and about 2,000 simple generated ones): all 12 commands ran without errors. On a vault that size `/think` reads a part and says in its first line how many notes it read out of how many. The generated notes were easy to set aside as filler, so thousands of real notes may still behave differently.
+- Not tested: the pack versions with main models other than Sonnet, Windows and Linux.
 
 ## Limits
 
-- Language: the commands answer in the language you write in. If you type only the command, the answer language can change from run to run. Write a few words in your language, or tell Claude your language in your `CLAUDE.md`.
+- Language: the commands are told to answer in the language you write in, but that is not reliable. In our tests in December 2026, a request written as a full English sentence still got an answer in another language in 3 of 7 runs. One line in a `CLAUDE.md` file in the vault's top folder fixed it in 7 of 7 runs: `Always answer me in English.` (write your own language there).
 - The answers are only as good as the notes. A thin vault gets a thin answer, and the commands are told to say so instead of filling gaps. They can still miss a link that a careful reader would catch.
-- Results depend on the model. The skills are plain instructions: a stronger model follows them closely, while a weaker one may skip a step.
+- Results depend on the model. The tests above used Sonnet. The skills are plain instructions: a stronger model follows them closely, while a weaker one, such as Haiku, may skip a step.
 
 ## If something goes wrong
 
 - A command isn't found: restart Claude Code, then check that `claude plugin list` shows `obsidian-thinking-skills`.
 - A different command runs: something else already uses that name. Use the long form, `/obsidian-thinking-skills:<command>`.
-- The answer is in the wrong language: add a few words in your language after the command.
+- The answer is in the wrong language: add a line like `Always answer me in English.` to `CLAUDE.md` in the vault's top folder (create the file if there is none).
 - A command misses part of your vault: start Claude Code in the vault's top folder, not in a subfolder.
+- Claude Code says `safeguards flagged this message`: Anthropic's safety filter sometimes stops a normal request. Start a new session and try again.
 
 ## License
 

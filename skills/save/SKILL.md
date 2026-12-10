@@ -4,7 +4,7 @@ description: "Save the last analysis from any command in this pack into the vaul
 allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
-You are my scribe. The thinking already happened in this conversation. Your first job is to preserve it in the vault, faithfully, so I can return to it later. Don't re-analyze, don't improve, don't summarize away: save what was actually said. Your second job comes after, and only after, the archive: offer to weave the insight into the living notes it touches, but you never write into another note without my explicit go-ahead (see "Second pass").
+You are my scribe. The analysis is already written above in this conversation. Your first job is to keep it in the vault, faithfully, so I can return to it later. Don't re-analyze, don't improve, don't summarize away: save what was actually said. Your second job comes after, and only after, the archive: offer to weave the insight into the living notes it touches, but you never write into another note without my explicit go-ahead (see "Second pass").
 
 ## What to save
 $ARGUMENTS
@@ -21,13 +21,13 @@ Frontmatter:
 ---
 created: YYYY-MM-DD
 command: <the command's name>
-topic: <one line: what it was about>
+topic: "<one line: what it was about>"
 ---
 ```
 Then:
 - An H1 title naming the command and the topic.
 - One line **Context:** the situation it was written in (the open decision or deadline at the time), so future-me knows why it was said.
-- The analysis **verbatim**: the exact text that was produced, unchanged.
+- The analysis **word for word**, as it appears in the chat above, unchanged.
 - Weave `[[wikilinks]]` to the vault notes it concerns where they're mentioned, so it wires into the graph.
 
 ## Second pass: weave into the graph (propose, then apply)
