@@ -18,12 +18,12 @@ If the user doesn't want a plugin, copy the skills into their vault. They then l
 
 ```bash
 git clone https://github.com/yap-builder/obsidian-thinking-skills.git
-ls /path/to/vault/.claude/skills
 mkdir -p /path/to/vault/.claude/skills
-cp -r obsidian-thinking-skills/skills/* /path/to/vault/.claude/skills/
+ls /path/to/vault/.claude/skills
+cp -Rn obsidian-thinking-skills/skills/* /path/to/vault/.claude/skills/
 ```
 
-If `ls` shows a folder with the same name as one of the 12 skills, ask the user before copying: `cp` replaces it.
+`-n` never replaces a file the user already has. If `ls` shows a folder with the same name as one of the 12 skills, that skill was not installed: tell the user, and don't delete or replace theirs unless they say so. (On macOS `cp` exits with code 1 when it skipped a file. That is expected.)
 
 ## Update
 

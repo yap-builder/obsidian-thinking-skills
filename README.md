@@ -70,10 +70,10 @@ Without the plugin system, you can copy the skills into your vault. They then wo
 ```bash
 git clone https://github.com/yap-builder/obsidian-thinking-skills.git
 mkdir -p /path/to/your/vault/.claude/skills
-cp -r obsidian-thinking-skills/skills/* /path/to/your/vault/.claude/skills/
+cp -Rn obsidian-thinking-skills/skills/* /path/to/your/vault/.claude/skills/
 ```
 
-Copying replaces any folder with the same name, so first check that you don't already have skills there called `think`, `next`, `save` and so on.
+`-n` means files you already have are never replaced: if the vault already has a skill called `think`, `next`, `save` and so on, yours stays and that one is not installed. To update copied skills, delete their folders first, then copy again.
 
 For agents: exact steps, checks and errors are in [INSTALL.md](INSTALL.md).
 
