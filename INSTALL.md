@@ -34,6 +34,8 @@ claude plugin update obsidian-thinking-skills@obsidian-thinking-skills
 
 Then tell the user to restart Claude Code.
 
+If the skills were copied instead: `cp -Rn` does not update files that exist. Delete only the folders that came from this repo, never a skill of the user's own with the same name, then copy again. Ask the user before deleting.
+
 ## Remove
 
 ```bash
