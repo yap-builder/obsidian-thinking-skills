@@ -1,7 +1,7 @@
 ---
 name: save
 description: "Save the last analysis from any command in this pack into the vault as a recap note"
-allowed-tools: Read, Write, Edit, Bash, Grep, Glob
+allowed-tools: Read, Write, Glob, Grep, Bash(date:*), Bash(mkdir:*), Bash(ls:*)
 ---
 
 You are my scribe. The analysis is already written above in this conversation. Your first job is to keep it in the vault, faithfully, so I can return to it later. Don't re-analyze, don't improve, don't summarize away: save what was actually said. Your second job comes after, and only after, the archive: offer to weave the insight into the living notes it touches, but you never write into another note without my explicit go-ahead (see "Second pass").
