@@ -73,7 +73,9 @@ mkdir -p /path/to/your/vault/.claude/skills
 cp -Rn obsidian-thinking-skills/skills/* /path/to/your/vault/.claude/skills/
 ```
 
-`-n` means files you already have are never replaced: if the vault already has a skill called `think`, `next`, `save` and so on, yours stays and that one is not installed. To update copied skills, delete their folders first, then copy again.
+`-n` means files you already have are never replaced: if the vault already has a skill called `think`, `next`, `save` and so on, your `SKILL.md` stays and that one is not installed. `cp` doesn't say what it skipped, so look at the folder first. If names clash, use the plugin instead: its long names, such as `/obsidian-thinking-skills:think`, always work.
+
+To update copied skills, delete only the folders you copied from here, never a skill of your own with the same name, then copy again.
 
 For agents: exact steps, checks and errors are in [INSTALL.md](INSTALL.md).
 
@@ -102,7 +104,7 @@ If a name is already taken by another command you have, use the long form, for e
 ## What it reads and writes
 
 - The commands that look across the vault skip `.obsidian/` and templates. Everything they read goes to Claude as part of the session, like any file Claude Code reads.
-- Only `/save` is meant to write. It creates a new note in `recaps/` (or a folder you name), never overwrites a file, and changes other notes only after you say yes. In our tests the vault stayed unchanged except for the notes `/save` added.
+- Only `/save` is meant to write. It creates a new note in `recaps/` (or a folder you name, in the vault or elsewhere on your computer), never overwrites a file, and changes other notes only after you say yes. In our tests the vault stayed unchanged except for the notes `/save` added.
 - `/attack` starts helper agents: 10 on Haiku, then 6 on Sonnet, then a four-round duel on Opus. It stops between rounds and asks before going on, so you can end early. A full run uses more of your plan than the other commands.
 
 ## Tested
